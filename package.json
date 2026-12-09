@@ -91,5 +91,10 @@
   },
   "volta": {
     "node": "16.13.0"
+  },
+  "overrides": {
+    "cross-spawn": "^7.1.2",
+    "websocket-driver": "^0.8.3",
+    "unzipper": "^0.12.5"
   }
 }
